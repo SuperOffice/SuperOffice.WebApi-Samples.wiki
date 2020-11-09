@@ -6,7 +6,7 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 ## 9 Nov 2020
 
-### Updates for SuperOffice.WebApi-Samples 1.0.0-preview1
+### Updates for SuperOffice.WebApi-Samples 1.0.0-preview2
 * Fixed [Issue #1](https://github.com/SuperOffice/SuperOffice.WebApi-Samples/issues/1), NullReferenceException when using AuthorizationUserNamePassword 
 * Added SuperOffice.WebApi.AuthorizationUserToken. This is on-site option, more info in the README.
 * Added IAddHeader interface to allow IAuthorization implementations opportunity to optionally add headers 
