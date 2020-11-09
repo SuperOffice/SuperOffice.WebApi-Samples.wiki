@@ -12,6 +12,7 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
   * i.e. for AuthorizationSystemUserToken & So-AppToken
 * Removed optional token validation on AuthorizationAccessToken. Token validation is mandatory.
 * Added SuperOffice.WebApi.Utilities.UrlUtility for common URL's based on Online Environment.
+* Added SuperOffice.WebApi.AuthorizationUserToken. This is on-site option, more info in the README.
 
 ## 2 Nov 2020
 
