@@ -4,6 +4,12 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 ## Change log:
 
+## TBD 2021
+
+### Updates
+* Renamed WebApiConfiguration to WebApiOptions
+* Moved Timeout property from WebApiOptions to base class RequestOptions
+
 ## 9 Nov 2020
 
 ### Updates for SuperOffice.WebApi-Samples 1.0.0-preview2
