@@ -14,6 +14,11 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
   * Agent.CancelRequest() will raise a TaskCanceledException
     * Application code must handle this exception, i.e. for logging, progress indication, etc.
 * Moved Timeout property from WebApiOptions to base class RequestOptions
+* New NetServer Services Functionality:
+  * Chat API
+  * PreferenceDescriptionLines
+  * TicketAttachment
+  * Mass Operations: Insert, Upsert, Delete, Truncate
 
 ## 9 Nov 2020
 
