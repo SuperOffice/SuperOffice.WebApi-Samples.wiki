@@ -8,6 +8,7 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 ### Updates for [SuperOffice.WebApi 1.0.0-preview3](https://www.nuget.org/packages/SuperOffice.WebApi/1.0.0-preview3)
 * Renamed WebApiConfiguration to WebApiOptions
+* Added ILogger support.
 * Added logic to Request canceling and timeout routine.
   * WebApiOptions.Timeout: can be changed between requests, i.e. flexibility between small and large requests.
     * Raises TimeoutException when surpassed.
