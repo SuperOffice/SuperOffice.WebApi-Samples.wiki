@@ -12,6 +12,7 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
   * WebApiOptions.Timeout: can be changed between requests, i.e. flexibility between small and large requests.
     * Raises TimeoutException when surpassed.
   * Agent.CancelRequest() will raise a TaskCanceledException
+    * Application code must handle this exception, i.e. for logging, progress indication, etc.
 * Moved Timeout property from WebApiOptions to base class RequestOptions
 
 ## 9 Nov 2020
