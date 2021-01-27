@@ -13,11 +13,6 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 #### New Features
 * Added ILogger support.
-* Added logic to Request canceling and timeout routine.
-  * WebApiOptions.Timeout: can be changed between requests, i.e. flexibility between small and large requests.
-    * Raises TimeoutException when surpassed.
-  * Agent.CancelRequest() will raise a TaskCanceledException
-    * Application code must handle this exception, i.e. for logging, progress indication, etc.
 * New NetServer Services Functionality:
   * Chat API
   * PreferenceDescriptionLines
@@ -26,6 +21,11 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 #### General Updates
 * Moved Timeout property from WebApiOptions to base class RequestOptions
+* Added logic to Request canceling and timeout routine.
+  * WebApiOptions.Timeout: can be changed between requests, i.e. flexibility between small and large requests.
+    * Raises TimeoutException when surpassed.
+  * Agent.CancelRequest() will raise a TaskCanceledException
+    * Application code must handle this exception, i.e. for logging, progress indication, etc.
 
 
 ## 9 Nov 2020
