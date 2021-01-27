@@ -8,6 +8,9 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 ### Updates
 * Renamed WebApiConfiguration to WebApiOptions
+* Added logic to Request canceling and timeout routine.
+  * WebApiOptions.Timeout: can be changed between requests, i.e. flexibility between small and large requests.
+  * New request exceptions: TaskCanceledException, TimeoutException, WebApiException
 * Moved Timeout property from WebApiOptions to base class RequestOptions
 
 ## 9 Nov 2020
