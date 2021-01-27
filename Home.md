@@ -7,19 +7,26 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 ## 27 Jan 2021
 
 ### Updates for [SuperOffice.WebApi 1.0.0-preview3](https://www.nuget.org/packages/SuperOffice.WebApi/1.0.0-preview3)
+
+#### Breaking Changes
 * Renamed WebApiConfiguration to WebApiOptions
+
+#### New Features
 * Added ILogger support.
 * Added logic to Request canceling and timeout routine.
   * WebApiOptions.Timeout: can be changed between requests, i.e. flexibility between small and large requests.
     * Raises TimeoutException when surpassed.
   * Agent.CancelRequest() will raise a TaskCanceledException
     * Application code must handle this exception, i.e. for logging, progress indication, etc.
-* Moved Timeout property from WebApiOptions to base class RequestOptions
 * New NetServer Services Functionality:
   * Chat API
   * PreferenceDescriptionLines
   * TicketAttachment
   * Mass Operations: Insert, Upsert, Delete, Truncate
+
+#### General Updates
+* Moved Timeout property from WebApiOptions to base class RequestOptions
+
 
 ## 9 Nov 2020
 
