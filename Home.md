@@ -4,6 +4,13 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 ## Change log:
 
+## 24 Sept 2021
+
+### Published release version 9.2.7935 (SuperOffice 9.2. R12)
+
+* Updated example package references to SuperOffice.WebApi version 9.2.7935. 
+* Updated SystemUserClient with Async methods for getting a ticket and jwt.
+
 ## 27 Jan 2021
 
 ### Updates for [SuperOffice.WebApi 1.0.0-preview3](https://www.nuget.org/packages/SuperOffice.WebApi/1.0.0-preview3)
