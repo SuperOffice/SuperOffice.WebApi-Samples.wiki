@@ -4,7 +4,7 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 ## Change log:
 
-## TBD
+## TBD (Est. May 2022)
 
 ### Published release of 10.1.3
 
