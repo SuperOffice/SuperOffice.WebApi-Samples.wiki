@@ -4,6 +4,32 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 ## Change log:
 
+## 27 May 2022
+
+### Published release of 10.1.3
+
+Lot of changes that separate concerns into different packages.
+
+* System user functionality moved into package SuperOffice.SystemUser.Client.
+
+* Extracted Authorizations into the following packages:
+  * SuperOffice.WebApi.Authorization, contains the following [default] authorizations:
+    * AuthorizationUsernamePassword
+    * AuthorizationTicket
+    * AuthorizationImplicit
+  * SuperOffice.WebApi.Authorization.AccessToken , contains:
+    * AuthorizationAccessToken
+  * SuperOffice.WebApi.Authorization.SystemUserTicket, depends on SuperOffice.SystemUser.Client package.
+    * AuthorizationSystemUserTicket
+
+* Changed Environment enum property to SubDomain string.
+
+* Added CancellationToken support
+ 
+## 25 May 2022
+
+### Published release version 10.1.2 (SuperOffice 10.1.2)
+
 ## 24 Sept 2021
 
 ### Published release version 9.2.7935 (SuperOffice 9.2. R12)
