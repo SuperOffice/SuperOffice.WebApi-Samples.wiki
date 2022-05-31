@@ -22,6 +22,9 @@ Lot of changes that separate concerns into different packages.
   * SuperOffice.WebApi.Authorization.SystemUserTicket, depends on SuperOffice.SystemUser.Client package.
     * AuthorizationSystemUserTicket
 
+* IAuthorization
+  * GetAuthorization changed, return type from a tuple to an AuthenticationHeaderValue.
+
 * Changed Environment enum property to SubDomain string.
 
 * Added CancellationToken support
