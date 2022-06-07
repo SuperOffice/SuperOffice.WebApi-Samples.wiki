@@ -6,7 +6,7 @@ Main information is in the [README.md](https://github.com/SuperOffice/SuperOffic
 
 ## 3 June 2022
 
-### Published release of 10.1.3.669
+### Published release of 10.1.4.104
 
 Lot of changes that separate concerns into different packages.
 
